@@ -47,6 +47,10 @@
 
 The internal structure of a doubly-linked list consists of elements that have both backward and forward references to the elements before and after them, respectively.
 
+<p align="center">
+<img src="https://raw.githubusercontent.com/jsdsl/doubly-linked-list/master/img/forward-backward-references.png" alt="Forward and backwards references example." width="75%">
+</p>
+
 ## Documentation
 
 #### `constructor`

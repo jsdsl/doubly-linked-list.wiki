@@ -45,6 +45,8 @@
 
 ## Structure
 
+The internal structure of a doubly-linked list consists of elements that have both backward and forward references to the elements before and after them, respectively.
+
 ## Documentation
 
 #### `constructor`

@@ -1,5 +1,3 @@
-# DoublyLinkedList
-
 ## Table of Contents
 
  - [Structure](#structure)

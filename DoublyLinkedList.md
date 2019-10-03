@@ -51,6 +51,20 @@ The internal structure of a doubly-linked list consists of elements that have bo
 <img src="https://raw.githubusercontent.com/jsdsl/doubly-linked-list/master/img/forward-backward-references.png" alt="Forward and backwards references example." width="75%">
 </p>
 
+In this particular implementation, this is accomplished with a series of nodes, beginning with a special 'prologue' node, and ending with another special node, the 'epilogue' node.
+
+<p align="center">
+<img src="https://raw.githubusercontent.com/jsdsl/doubly-linked-list/master/img/prologue-epilogue-nodes.png" alt="Prologue and epilogue nodes example." width="75%">
+</p>
+
+The use of these special nodes allows us to avoid having to check preceding and successive node references against `null` or `undefined`, and allows us to easily check the integrity of a list by ensuring that every internal node (i.e. non-special node, i.e. nodes that are not prologue or epilogue nodes) has a proper preceding and successive node reference. With this configuration, I personally find it much easier to ensure that during iteration, you haven't simply 'fallen off the end' of the list, and if you _have_, you know something has definitively gone wrong.
+
+One of the advantages of using any type of linked list is that we can modify the contents of the list in constant O(1) time, rather than the linear O(n) time that would be required to modify a more traditional list-type (such as an [ArrayList](https://github.com/jsdsl/array-list)).
+
+Examples of operations that have superior time-complexities for doubly-linked lists (or singly-linked lists, for that matter) over traditional lists are [`#insertFirst`](#insertfirst), [`#insertAfter`](#insertafter), or [`#removeFirst`](#removefirst).
+
+Of course, this is not always the case. Doubly-linked lists do have their downsides - random access requires linear time rather than the constant time required for your average array. Accessing the <em>k</em>th element of a doubly-linked list will require _k_ iterations.
+
 ## Documentation
 
 #### `constructor`

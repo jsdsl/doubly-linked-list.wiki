@@ -1,4 +1,4 @@
-This is the wiki page for the JSDSL DoublyLinkedList. Visiting the following pages for detailed documentation.
+This is the wiki page for the JSDSL DoublyLinkedList. Visit the following pages for detailed documentation.
 
  - [DoublyLinkedList](https://github.com/jsdsl/doubly-linked-list/wiki/DoublyLinkedList)
    - [Structure](https://github.com/jsdsl/doubly-linked-list/wiki/DoublyLinkedList#structure)
